@@ -1,0 +1,6 @@
+data/
+__pycache__/
+.pytest_cache/
+.venv/
+checkpoints/
+results/my_images.png
